@@ -6,3 +6,6 @@ Player:
 > MEN : int 
 
 Los demás atributos se calcularán en base a los atributos base.
+
+Títulos
+Los titulos son tus logros importantes en el Reino

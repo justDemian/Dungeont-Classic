@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaña.md",
+                "file": "Personaje.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Campaña"
+              "title": "Personaje"
             }
           }
         ],
@@ -233,8 +233,8 @@
   },
   "active": "f4ea09d99e761b5d",
   "lastOpenFiles": [
-    "Personaje.md",
     "Campaña.md",
+    "Personaje.md",
     "Planificación/Entidad.md",
     "Dungeont.md",
     "Planificación",
