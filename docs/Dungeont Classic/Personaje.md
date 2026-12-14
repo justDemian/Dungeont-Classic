@@ -7,5 +7,5 @@ Player:
 
 Los demás atributos se calcularán en base a los atributos base.
 
-Títulos
+## Títulos
 Los títulos son tus logros importantes en el Reino además describen como otras personas te recibirán
