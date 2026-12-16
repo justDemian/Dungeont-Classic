@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://bigadjtghio6r"]
 
 [ext_resource type="Texture2D" uid="uid://d3fesmgeend1m" path="res://res/assets/simple_mesh_isotiles.png" id="1_tjl6x"]
+[ext_resource type="PackedScene" uid="uid://bbm6mxg51yb7t" path="res://scenes/player_token.tscn" id="2_xl1yy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xl1yy"]
 texture = ExtResource("1_tjl6x")
@@ -19,5 +20,8 @@ sources/0 = SubResource("TileSetAtlasSource_xl1yy")
 [node name="test_world" type="Node2D" unique_id=667163758]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=466945874]
+scale = Vector2(3, 3)
 tile_map_data = PackedByteArray("AAD/////AAAAAAAAAAAAAP7/AAAAAAAAAAAAAP3/AAAAAAAAAAABAPz/AAAAAAAAAAABAP3/AAAAAAAAAAABAP7/AAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAABAAAAAAAAAAAAAAABAP//AAAAAAAAAAACAP7/AAAAAAAAAAD//wAAAAAAAAAAAAD//wEAAAAAAAAAAAAAAAIAAAAAAAAAAAD+/wEAAAAAAAAAAAD+/wIAAAAAAAAAAAD9/wMAAAAAAAAAAAD+/wQAAAAAAAAAAAD+/wMAAAAAAAAAAAD//wIAAAAAAAAAAAD//wMAAAAAAAAAAAD//wQAAAAAAAAAAAD+/wUAAAAAAAAAAAD9/wIAAAAAAAAAAAD9/wEAAAAAAAAAAAD+/wAAAAAAAAAAAAD+////AAAAAAAAAAD///7/AAAAAAAAAAD///3/AAAAAAAAAAAAAPz/AAAAAAAAAAAAAPv/AAAAAAAAAAAAAPr/AAAAAAAAAAD///v/AAAAAAAAAAD///z/AAAAAAAAAAD+//3/AAAAAAAAAAD+//7/AAAAAAAAAAD9////AAAAAAAAAAD9/wAAAAAAAAAAAAD8/wEAAAAAAAAAAAA=")
 tile_set = SubResource("TileSet_qt5u7")
+
+[node name="Player_Token" parent="TileMapLayer" unique_id=1683492750 instance=ExtResource("2_xl1yy")]
