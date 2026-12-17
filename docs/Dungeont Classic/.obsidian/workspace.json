@@ -41,16 +41,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Campaña.md",
+                "file": "Planificación/Entidad.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Campaña"
+              "title": "Entidad"
+            }
+          },
+          {
+            "id": "8dc86f35b4b55efe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Planificación/Diálogos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Diálogos"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -217,15 +231,16 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "851ff7e7582a5a16",
+  "active": "8dc86f35b4b55efe",
   "lastOpenFiles": [
-    "Nombre del Continente.md",
-    "Personaje.md",
-    "Campaña.md",
     "Planificación/Entidad.md",
     "Dungeont.md",
-    "Planificación",
     "Documentación/Manual.md",
+    "Planificación/Diálogos.md",
+    "Personaje.md",
+    "Nombre del Continente.md",
+    "Documentación/Campaña.md",
+    "Planificación",
     "Documentación"
   ]
 }
