@@ -45,6 +45,8 @@ También los daños y bloqueos tienen sus respectivas animaciones.
 ## Hechizos
 No te preocupes, al ocupar colores, los elementos serán más identificables, por ende tu compendio de hechizos será más legible.
 
+Los hechizos se pueden comprar en diferentes estaciones y su adquisición es acorde al tipo de hechizo de interés.
+
 ## Equipo
 El loot, lo más importante y la razón secreta de cada aventurero que entra a una mazmorra.
 
