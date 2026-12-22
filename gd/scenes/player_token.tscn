@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bbm6mxg51yb7t"]
 
 [ext_resource type="Texture2D" uid="uid://t2fo60h2ecnx" path="res://res/aseprite/token.png" id="1_23v8v"]
+[ext_resource type="Script" uid="uid://cmgvmpo8ic6nu" path="res://scripts/player_token.gd" id="1_nof10"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qt5u7"]
 animations = [{
@@ -14,8 +15,24 @@ animations = [{
 }]
 
 [node name="Player_Token" type="Node2D" unique_id=1683492750]
+script = ExtResource("1_nof10")
 
 [node name="Camera" type="Camera2D" parent="." unique_id=1807282595]
 
 [node name="SpriteState" type="AnimatedSprite2D" parent="." unique_id=2115279884]
 sprite_frames = SubResource("SpriteFrames_qt5u7")
+
+[node name="player_button" type="Button" parent="." unique_id=1858477037]
+offset_left = -8.0
+offset_top = 11.0
+offset_right = 8.0
+offset_bottom = 20.0
+
+[node name="player_button_aux" type="Button" parent="." unique_id=607754717]
+offset_left = -5.0
+offset_top = -11.0
+offset_right = 5.0
+offset_bottom = 11.0
+
+[connection signal="pressed" from="player_button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="player_button_aux" to="." method="_on_button_pressed"]
