@@ -2,7 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://t2fo60h2ecnx" path="res://res/aseprite/token.png" id="1_23v8v"]
 [ext_resource type="Script" uid="uid://cmgvmpo8ic6nu" path="res://scripts/player_token.gd" id="1_nof10"]
-[ext_resource type="Texture2D" uid="uid://cblds60c1lemj" path="res://res/assets/ui/action_buttons/sword_fight.png" id="3_d0d4j"]
+[ext_resource type="Texture2D" uid="uid://domd0trmqo30n" path="res://res/assets/ui/action_buttons/button_move.png" id="3_d0d4j"]
+[ext_resource type="FontFile" uid="uid://3psq47468elu" path="res://res/fonts/Alkhemikal.ttf" id="4_fis4s"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qt5u7"]
 animations = [{
@@ -29,6 +30,7 @@ offset_top = 11.0
 offset_right = 8.0
 offset_bottom = 20.0
 flat = true
+metadata/_edit_use_anchors_ = true
 
 [node name="player_button_aux" type="Button" parent="." unique_id=607754717]
 offset_left = -5.0
@@ -36,27 +38,37 @@ offset_top = -11.0
 offset_right = 5.0
 offset_bottom = 11.0
 flat = true
+metadata/_edit_use_anchors_ = true
 
 [node name="Actions" type="Control" parent="." unique_id=298162862]
 layout_mode = 3
 anchors_preset = 0
 offset_left = -20.0
-offset_top = 21.0
+offset_top = 28.0
 offset_right = 20.0
-offset_bottom = 61.0
+offset_bottom = 68.0
+metadata/_edit_use_anchors_ = true
 
-[node name="TextureButton" type="TextureButton" parent="Actions" unique_id=170747797]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.28300002
-anchor_right = 0.28300002
-offset_left = -0.32000065
-offset_top = 14.0
-offset_right = 31.68
-offset_bottom = 46.0
-rotation = -0.7853982
-scale = Vector2(0.4, 0.4)
+[node name="button_move" type="TextureButton" parent="Actions" unique_id=2079528074]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 2.0
+offset_right = 44.0
+offset_bottom = 34.0
+scale = Vector2(0.5, 0.5)
 texture_normal = ExtResource("3_d0d4j")
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="Actions/button_move" unique_id=1824094286]
+layout_mode = 0
+offset_left = -18.0
+offset_top = 34.0
+offset_right = 57.0
+offset_bottom = 57.0
+theme_override_fonts/font = ExtResource("4_fis4s")
+theme_override_font_sizes/font_size = 18
+text = "MOVERSE"
+metadata/_edit_use_anchors_ = true
 
 [connection signal="pressed" from="player_button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="player_button_aux" to="." method="_on_button_pressed"]
