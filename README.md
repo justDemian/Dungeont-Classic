@@ -47,6 +47,9 @@ No te preocupes, al ocupar colores, los elementos serán más identificables, po
 
 Los hechizos se pueden comprar en diferentes estaciones y su adquisición es acorde al tipo de hechizo de interés.
 
+## Campaña
+La historia tiene guiños y referencias, más que nada está para justificar las mecánicas :)
+
 ## Equipo
 El loot, lo más importante y la razón secreta de cada aventurero que entra a una mazmorra.
 
