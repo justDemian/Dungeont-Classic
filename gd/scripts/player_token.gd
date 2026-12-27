@@ -17,6 +17,9 @@ func _process(delta: float) -> void:
 func show_actions(active:bool=true) -> void:
 	actions.visible = active
 
+func move_mode(active:bool = true) -> void:
+	actions.visible = false
+
 func _on_button_pressed() -> void:
 	if !selected:
 		selected = true
@@ -24,3 +27,8 @@ func _on_button_pressed() -> void:
 	else:
 		selected = false
 		show_actions(false)
+
+
+func _on_move_button_pressed() -> void:
+	print("Enter into move_mode")
+	move_mode()

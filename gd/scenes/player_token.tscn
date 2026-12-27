@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://t2fo60h2ecnx" path="res://res/aseprite/token.png" id="1_23v8v"]
 [ext_resource type="Script" uid="uid://cmgvmpo8ic6nu" path="res://scripts/player_token.gd" id="1_nof10"]
+[ext_resource type="Texture2D" uid="uid://domd0trmqo30n" path="res://res/assets/ui/action_buttons/button_move.png" id="3_d0d4j"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qt5u7"]
 animations = [{
@@ -47,10 +48,16 @@ offset_right = 20.0
 offset_bottom = 68.0
 metadata/_edit_use_anchors_ = true
 
-[node name="TextureButton" type="TextureButton" parent="Actions" unique_id=165311509]
+[node name="move_button" type="TextureButton" parent="Actions" unique_id=165311509]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 2.0
+offset_top = 14.0
+offset_right = 66.0
+offset_bottom = 78.0
+rotation = -0.7853982
+scale = Vector2(0.4, 0.4)
+texture_normal = ExtResource("3_d0d4j")
 
 [connection signal="pressed" from="player_button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="player_button_aux" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Actions/move_button" to="." method="_on_move_button_pressed"]
