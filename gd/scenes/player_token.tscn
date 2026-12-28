@@ -21,9 +21,12 @@ script = ExtResource("1_nof10")
 [node name="Camera" type="Camera2D" parent="." unique_id=1807282595]
 
 [node name="SpriteState" type="AnimatedSprite2D" parent="." unique_id=2115279884]
+position = Vector2(0, -15)
 sprite_frames = SubResource("SpriteFrames_qt5u7")
+metadata/_edit_group_ = true
 
-[node name="player_button" type="Button" parent="." unique_id=1858477037]
+[node name="player_button" type="Button" parent="SpriteState" unique_id=1858477037]
+visible = false
 offset_left = -8.0
 offset_top = 11.0
 offset_right = 8.0
@@ -31,7 +34,8 @@ offset_bottom = 20.0
 flat = true
 metadata/_edit_use_anchors_ = true
 
-[node name="player_button_aux" type="Button" parent="." unique_id=607754717]
+[node name="player_button_aux" type="Button" parent="SpriteState" unique_id=607754717]
+visible = false
 offset_left = -5.0
 offset_top = -11.0
 offset_right = 5.0
@@ -40,12 +44,13 @@ flat = true
 metadata/_edit_use_anchors_ = true
 
 [node name="Actions" type="Control" parent="." unique_id=298162862]
+visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_left = -20.0
-offset_top = 28.0
+offset_top = 11.0
 offset_right = 20.0
-offset_bottom = 68.0
+offset_bottom = 51.0
 metadata/_edit_use_anchors_ = true
 
 [node name="move_button" type="TextureButton" parent="Actions" unique_id=165311509]
@@ -58,6 +63,6 @@ rotation = -0.7853982
 scale = Vector2(0.4, 0.4)
 texture_normal = ExtResource("3_d0d4j")
 
-[connection signal="pressed" from="player_button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="player_button_aux" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="SpriteState/player_button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="SpriteState/player_button_aux" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Actions/move_button" to="." method="_on_move_button_pressed"]
