@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Dungeont_Classic"
 run/main_scene="uid://uplvj1olbpxv"
-config/features=PackedStringArray("4.7", "Mobile")
+config/features=PackedStringArray("4.8", "Mobile")
 config/icon="res://icon.svg"
 
 [display]
