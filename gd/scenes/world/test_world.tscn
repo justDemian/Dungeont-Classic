@@ -2,9 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://bbm6mxg51yb7t" path="res://scenes/player_token.tscn" id="2_xl1yy"]
 
+[sub_resource type="TileSet" id="TileSet_tjl6x"]
+
 [node name="test_world" type="Node2D" unique_id=667163758]
 
 [node name="GroundLayer" type="TileMapLayer" parent="." unique_id=1059921867]
+tile_set = SubResource("TileSet_tjl6x")
 
 [node name="HighlightLayer" type="TileMapLayer" parent="." unique_id=1084823169]
 

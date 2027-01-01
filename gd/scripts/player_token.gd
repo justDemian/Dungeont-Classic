@@ -44,4 +44,4 @@ func play_path(cells: Array[Vector2i], world_positions: Array[Vector2]) -> void:
 	tween.finished.connect(func() -> void:
 		is_moving = false
 		path_finished.emit()
-		);
+	)
